@@ -72,8 +72,6 @@ export function ImageCard({ image, onClick, className = '', priority = false }: 
           />
         )}
         
-        <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-opacity duration-200" />
-        
         <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
           <p className="text-white text-sm font-medium truncate">
             by {image.author}
